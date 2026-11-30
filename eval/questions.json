@@ -1,0 +1,8 @@
+[
+  {"id": "Q1", "question": "Why did late deliveries go up in September?", "incident": "INC-1", "kpi": "late_delivery_rate", "expect_any": ["XpressLog"]},
+  {"id": "Q2", "question": "Kenapa tingkat keterlambatan pengiriman naik di pertengahan September?", "incident": "INC-1", "kpi": "late_delivery_rate", "expect_any": ["XpressLog"]},
+  {"id": "Q3", "question": "Why did the refund rate increase in October?", "incident": "INC-2", "kpi": "refund_rate", "expect_any": ["S017"]},
+  {"id": "Q4", "question": "退款率為什麼在十月上升？", "incident": "INC-2", "kpi": "refund_rate", "expect_any": ["S017"]},
+  {"id": "Q5", "question": "What caused the spike in payment-failure tickets?", "incident": "INC-3", "kpi": "payment_ticket_rate", "expect_any": ["CreditCard", "credit card"]},
+  {"id": "Q6", "question": "Why did customer-service ticket volume jump in late October?", "incident": "INC-3", "kpi": "ticket_rate", "expect_any": ["CreditCard", "credit card", "payment"]}
+]
